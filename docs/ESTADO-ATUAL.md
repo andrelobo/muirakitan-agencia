@@ -4,8 +4,8 @@
 
 **Última atualização:** sexta-feira, 18/12/2026
 **Branch:** `main`
-**HEAD antes desta mudança:** `0f0db93` — `docs(workflow): documenta fluxo de PR automatizado no estado atual (#3)`
-**Working tree:** alterações pendentes de commit; `main` estava sincronizada com `origin/main`
+**HEAD:** `36f49f9` — `feat(portfolio): adiciona Ótica Amazônia como produto (#4)`
+**Working tree:** limpo; `main` sincronizada com `origin/main`
 
 ---
 
@@ -193,7 +193,7 @@ Produto adicionado pelo fluxo já documentado no `README.md` (registro + captura
 
 O texto do case descreve só funcionalidades confirmadas do produto. A imagem é de demonstração e o link externo abre a tela de login. Front e health da API da Ótica respondiam HTTP 200 em 18/12/2026.
 
-**Publicação:** não executada. O `AGENTS.md` deste repo proíbe deploy por agente; push/deploy dependem de autorização explícita do fundador.
+**Publicação:** push, PR e merge autorizados pelo fundador e executados com `pr-auto` — PR #4, squash, commit `36f49f9` na `main`. Deploy da hospedagem não foi executado (o `AGENTS.md` proíbe deploy por agente); o domínio `muirakitan.com.br` não resolveu nesta máquina para conferir o ar.
 
 ---
 
@@ -248,7 +248,7 @@ O texto do case descreve só funcionalidades confirmadas do produto. A imagem é
 - **31/10/2026** — tema escuro verde baseado no `muirakitan-model`, correções de logo/botões/Hero/Agenda, renomeação ZERA → Jupati, governança MEF-1 (`AGENTS.md`, `CONTEXT.md`, `docs/mef/**`).
 - **03/11/2026** — análise do repositório (bug de data, persistência, acessibilidade, drift de docs), seção Portfólio com 7 projetos, seção de engenharia reversa com oferta comercial e roteiro de piloto, revisão de documentação (tema escuro, referências MEF, template ADR) e base de SEO com OG image, sitemap, cases estáticos e faixa de projetos no hero.
 - **04/11/2026** — correção do fuso nas exportações de calendário (Google Calendar e ICS adiantavam um dia em Manaus), endurecimento do schema de `loadBookings` e reposicionamento da home para o dono de negócio local (ADR-001): hero, vitrine de serviços, triagem da agenda, contato e metadados.
-- **18/12/2026** — Ótica Amazônia adicionada como 8º produto do portfólio (dados, captura, case e sitemap), contagem do hero ajustada e docs atualizados; sem deploy.
+- **18/12/2026** — Ótica Amazônia adicionada como 8º produto do portfólio (dados, captura, case e sitemap), contagem do hero ajustada e docs atualizados; aprovado no PR #4 (`36f49f9`), sem deploy de hospedagem.
 
 ---
 
