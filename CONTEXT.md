@@ -32,7 +32,7 @@ src/
 │   ├── services.ts       # 8 serviços oferecidos
 │   ├── process.ts        # 4 etapas do diagnóstico
 │   ├── faq.ts            # 10 perguntas frequentes
-│   ├── projects.ts       # 7 projetos do portfólio
+│   ├── projects.ts       # 8 projetos do portfólio
 │   └── reverse.ts        # 3 ofertas de engenharia reversa
 ├── hooks/                # Hooks React
 │   └── useBookings.ts    # Gerenciamento de agenda no localStorage
@@ -58,7 +58,7 @@ public/
 |-------|---------|-----------|
 | Hero | `#topo` | Section principal com proposta de valor e faixa de 3 projetos em destaque |
 | Serviços | `#servicos` | Grid de 8 frentes de serviço |
-| Portfólio | `#projetos` | Galeria de 7 projetos; cada card abre o case interno |
+| Portfólio | `#projetos` | Galeria de 8 projetos; cada card abre o case interno |
 | Cases (estáticos) | `/projetos/<slug>/index.html` | Página de case com conteúdo único, imagem, canonical e JSON-LD |
 | Engenharia reversa | `#engenharia-reversa` | Ofertas de diagnóstico de legado, contrato de API e reconstrução |
 | Metodologia | `#metodologia` | Como IA com governança é aplicada |
@@ -73,8 +73,8 @@ public/
 - IA governada, sites, apps, automações, IA, APIs, contabil/ERP, RPA
 - Cada serviço tem: id, title, shortTitle, tagline, description, highlights, deliverables, durationMinutes, icon
 
-#### Portfólio (7 projetos)
-- Alcenir Silva (site profissional), Manausmacaco (portfólio de arte), Heberton Pinheiro (site institucional), UrbanRank (web app), Apa Locadora (landing page), Moari Agro (proposta digital) e Fortunato Tapeçaria (e-commerce)
+#### Portfólio (8 projetos)
+- Alcenir Silva (site profissional), Manausmacaco (portfólio de arte), Heberton Pinheiro (site institucional), UrbanRank (web app), Apa Locadora (landing page), Moari Agro (proposta digital), Fortunato Tapeçaria (e-commerce) e Ótica Amazônia (sistema de gestão)
 - Cada projeto tem: id, name, category, description, url, image, imageAlt e `featured` opcional
 - `FEATURED_PROJECTS` alimenta a faixa “Projetos entregues” no hero (Heberton, Moari e UrbanRank)
 - Capturas em `public/portfolio/`, 800x500, PNG otimizado
@@ -177,7 +177,7 @@ public/
 ### 4.6 SEO, imagens e cases
 
 - `index.html` concentra canonical, Open Graph, Twitter Card, `theme-color` e JSON-LD de `ProfessionalService`.
-- `public/og-image.png` (1200x630) é o card social; `public/robots.txt` e `public/sitemap.xml` cobrem a home e os sete cases.
+- `public/og-image.png` (1200x630) é o card social; `public/robots.txt` e `public/sitemap.xml` cobrem a home e os oito cases.
 - Páginas de case são HTML estático em `public/projetos/<slug>/index.html`, com `case.css` compartilhado; funcionam sem rewrite do SPA.
 - Cards do Hero e do Portfólio apontam para `/projetos/<slug>/index.html`; o link externo do site fica em link separado.
 - Imagens do portfólio usam `loading="lazy"`; a imagem principal de cada case é pré-carregada com `fetchpriority="high"`.
