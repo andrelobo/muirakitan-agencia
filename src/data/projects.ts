@@ -90,6 +90,17 @@ export const PROJECTS: Project[] = [
     imageAlt:
       'Página inicial do portfólio de Manausmacaco com obra de arte em destaque.',
   },
+  {
+    id: 'otica-amazonia',
+    name: 'Ótica Amazônia',
+    category: 'Sistema de gestão',
+    description:
+      'Aplicativo para cadastrar clientes, registrar vendas parceladas, baixar parcelas e acompanhar o financeiro da loja no computador, tablet ou celular.',
+    url: 'https://oticaamazonia3.vercel.app',
+    image: '/portfolio/otica-amazonia.png',
+    imageAlt:
+      'Tela de visão geral do sistema Ótica Amazônia com resumo financeiro, gráfico de vendas e parcelas a receber.',
+  },
 ];
 
 export const FEATURED_PROJECTS = PROJECTS.filter((project) => project.featured);

@@ -11,7 +11,7 @@ const STATS = [
   { value: 'Manaus', label: 'atendimento local' },
   { value: '48h', label: 'para o primeiro retorno' },
   { value: '90d', label: 'de garantia na entrega' },
-  { value: '7', label: 'projetos no portfólio' },
+  { value: '8', label: 'projetos no portfólio' },
 ];
 
 export function Hero({ onOpenAgenda }: HeroProps) {

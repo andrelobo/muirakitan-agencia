@@ -114,12 +114,14 @@ reenviar o pedido e cancelar.
 
 ## Portfólio
 
-A seção `#projetos` (`src/components/sections/Portfolio.tsx`) exibe sete projetos
+A seção `#projetos` (`src/components/sections/Portfolio.tsx`) exibe oito projetos
 em `src/data/projects.ts`, com capturas 16:10 em `public/portfolio/`. Cada card
 abre uma página de case no próprio domínio; o link externo do site fica separado.
 
-Para adicionar um projeto, inclua o registro em `projects.ts`, a captura 800x500
-e a página em `public/projetos/<slug>/index.html`.
+Para adicionar um projeto, inclua o registro em `projects.ts`, a captura 800x500,
+a página em `public/projetos/<slug>/index.html`, a entrada no `sitemap.xml` e
+ajuste a contagem de projetos no hero (`Hero.tsx`). Marque `featured` apenas se
+quiser substituir um dos três cards da faixa “Projetos entregues”.
 
 ## Engenharia reversa assistida
 
@@ -137,7 +139,7 @@ Nenhuma análise começa sem autorização escrita do titular.
   JSON-LD de `ProfessionalService`.
 - `public/og-image.png` é o card social de 1200x630.
 - `public/robots.txt` e `public/sitemap.xml` apontam para o domínio de
-  `BRAND.url` e listam a home mais as sete páginas de case.
+  `BRAND.url` e listam a home mais as oito páginas de case.
 - As páginas de case ficam em `public/projetos/<slug>/index.html`, com CSS
   compartilhado em `public/projetos/case.css`; são estáticas e não dependem de
   rewrite do SPA.

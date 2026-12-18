@@ -2,10 +2,10 @@
 
 > **Snapshot de sessão.** Documento curto e volátil: descreve *onde o projeto está agora* para retomar o contexto rapidamente. Para arquitetura e regras permanentes, ver `CONTEXT.md`; para limites operacionais, `AGENTS.md`.
 
-**Última atualização:** sexta-feira, 06/11/2026
+**Última atualização:** sexta-feira, 18/12/2026
 **Branch:** `main`
-**HEAD:** `3d6a798` — `chore(tooling): adiciona script pr-auto para automatizar fluxo de PR (#2)`
-**Working tree:** limpo; `main` sincronizada com `origin/main`
+**HEAD antes desta mudança:** `0f0db93` — `docs(workflow): documenta fluxo de PR automatizado no estado atual (#3)`
+**Working tree:** alterações pendentes de commit; `main` estava sincronizada com `origin/main`
 
 ---
 
@@ -178,16 +178,34 @@ pr-auto feat/nova-funcionalidade "feat(escopo): descrição" "Título do PR" "Co
 
 **Risco conhecido:** o script usa `git add -A`, então commita *tudo* que estiver no working tree. Ele imprime os arquivos do commit antes de confirmar, mas alterações não intencionais no working tree entram no PR — conferir a lista impressa. PRs #1 (`feat/service-cards-images`) e #2 (`chore/pr-auto-script`) já foram abertos e mergeados por este fluxo.
 
+### 2.11 Sessão de 18/12/2026 — Ótica Amazônia entra no portfólio
+
+Produto adicionado pelo fluxo já documentado no `README.md` (registro + captura + case), sem alterar componentes visuais, cores, tipografia nem comportamento do site.
+
+| Arquivo | Mudança |
+|---|---|
+| `src/data/projects.ts` | 8º projeto: `otica-amazonia`, categoria “Sistema de gestão”, URL de produção e imagem `/portfolio/otica-amazonia.png`; **sem `featured`**, para manter os 3 cards da faixa do hero |
+| `public/portfolio/otica-amazonia.png` | Captura 800x500, 256 cores, 53 kB, gerada da tela de Visão geral do manual da Ótica (dados de demonstração) |
+| `public/projetos/otica-amazonia/index.html` | Case estático com canonical, OG/Twitter, JSON-LD, ficha do projeto e aviso de que o acesso ao site é restrito à equipe da loja |
+| `public/sitemap.xml` | 9ª URL (home + 8 cases), `lastmod` 2026-12-18 |
+| `src/components/sections/Hero.tsx` | Apenas a estatística: 7 → 8 projetos; sem mudança de layout |
+| `README.md`, `CONTEXT.md` | Contagens atualizadas e instrução de como adicionar projeto (inclui sitemap e contagem do hero) |
+
+O texto do case descreve só funcionalidades confirmadas do produto. A imagem é de demonstração e o link externo abre a tela de login. Front e health da API da Ótica respondiam HTTP 200 em 18/12/2026.
+
+**Publicação:** não executada. O `AGENTS.md` deste repo proíbe deploy por agente; push/deploy dependem de autorização explícita do fundador.
+
 ---
 
 ## 3. Estado verificado
 
 | Gate | Resultado |
 |---|---|
-| `npm run typecheck` | ✅ sem erros |
-| `npm run lint` | ✅ 0 warnings, 0 errors (33 arquivos) |
-| `npm run build` | ✅ `dist/` gerado: JS 333,95 kB (102,16 kB gzip), CSS 30,04 kB (6,46 kB gzip) |
-| `npm audit --omit=dev` | ✅ 0 vulnerabilidades |
+| `npm run typecheck` | ✅ sem erros (18/12/2026) |
+| `npm run lint` | ✅ 0 warnings, 0 errors (18/12/2026) |
+| `npm run build` | ✅ `dist/` gerado em 18/12/2026: JS 337,31 kB (103,08 kB gzip), CSS 33,39 kB (6,84 kB gzip) |
+| Case novo | ✅ HTML, JSON-LD, assets e sitemap (9 URLs) validados; case e imagem presentes em `dist/` |
+| `npm audit --omit=dev` | ✅ 0 vulnerabilidades (checagem anterior) |
 | Verificação visual | ✅ hero, serviços, metodologia, agenda e mobile 390px via Chrome headless |
 | Correção de fuso | ✅ Google Calendar e ICS conferidos com `TZ=America/Manaus` |
 | Validação de bookings | ✅ 10 casos de schema via `jiti` |
@@ -230,6 +248,7 @@ pr-auto feat/nova-funcionalidade "feat(escopo): descrição" "Título do PR" "Co
 - **31/10/2026** — tema escuro verde baseado no `muirakitan-model`, correções de logo/botões/Hero/Agenda, renomeação ZERA → Jupati, governança MEF-1 (`AGENTS.md`, `CONTEXT.md`, `docs/mef/**`).
 - **03/11/2026** — análise do repositório (bug de data, persistência, acessibilidade, drift de docs), seção Portfólio com 7 projetos, seção de engenharia reversa com oferta comercial e roteiro de piloto, revisão de documentação (tema escuro, referências MEF, template ADR) e base de SEO com OG image, sitemap, cases estáticos e faixa de projetos no hero.
 - **04/11/2026** — correção do fuso nas exportações de calendário (Google Calendar e ICS adiantavam um dia em Manaus), endurecimento do schema de `loadBookings` e reposicionamento da home para o dono de negócio local (ADR-001): hero, vitrine de serviços, triagem da agenda, contato e metadados.
+- **18/12/2026** — Ótica Amazônia adicionada como 8º produto do portfólio (dados, captura, case e sitemap), contagem do hero ajustada e docs atualizados; sem deploy.
 
 ---
 
